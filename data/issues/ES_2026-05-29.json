@@ -1,0 +1,926 @@
+{
+  "geo": {
+    "code": "ES",
+    "name": "Испания",
+    "lang": "es",
+    "country": "ES",
+    "teamlead": "—"
+  },
+  "date": "2026-05-29",
+  "coverage_days": 7,
+  "raw_count": 60,
+  "prev_issue": "",
+  "inforeasons": [
+    {
+      "id": "IP01",
+      "title": "La subida del euríbor amenaza con rozar el 3% en verano",
+      "category": "bancos-tax",
+      "description": "El aumento del euríbor encarece las hipotecas en 670 euros anuales, golpeando el presupuesto familiar. Es el momento de buscar alternativas para proteger los ahorros frente a la subida de costes.",
+      "trigger": "crisis",
+      "urgency": "срочно 24-48ч",
+      "source_type": "топовое СМИ",
+      "source": "El Correo",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUmtyVmQ3cEhuZU81RjhsM19OYmlzUjBwakJNZkV0TUN3b3NHRmtCcXlqbC1HUHdBanMxNjBJbTlXdjNoTEFJRmpqNEltREFXazJoVkd6eG4zSEVmcGdkVF9NUzJuSHp0YmgydmhlUGx4WjlZUzQxcFRRVXh0VVc5Z25BTC1VOTJNYjUtZ3h3N3NLX0F1Mkk4X2NDNktacXFrUzN2ZTZLS1VfUdIBrwFBVV95cUxPVzl5RUNsQkVuYVcxV3BLS2NxLTBsVEtjM2I2LXlZMHNwTFdDb0xjbXF0VFRVUWZJVjFfTUNpbWxFeHR4bDlLd0hqdmR3U3V4Tl9tUVVPUmR0Tl83RlhXbnAwaGxLbTlKLUlTSUJaVEdlQXNEdlp0STdqY3JPTE4xMHpkUTlMekR6Z0lnMEtWVUxCTGQxNnFwUmZiSmRYYTMtb255YjlLOU10OGViVnBN?oc=5",
+      "date": "2026-05-29"
+    },
+    {
+      "id": "IP02",
+      "title": "La inflación en España se mantiene en el 3,2% en pleno shock energético",
+      "category": "экономика",
+      "description": "La inflación persistente erosiona el poder adquisitivo de las pensiones y los ahorros. La estabilidad financiera requiere hoy más que nunca inversiones que superen el índice de precios al consumo.",
+      "trigger": "dinero",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "LaSexta",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObU9PTUo5WWV1eDUwVm52X3NsUkVNUUI2aGdxSGRXYzVaZHkxbi16dmhwUkpNZUpmc201aGlXOC1Tb2hXLXVKNEZlTEs0RkZfSHozWDA5bE5hTldYQjNwaWxGQWl4eEF4T3JydVFBUkRCU3l2dW1ITDQtMzczWGlGd1JuZ3ZjNnAxSWhQUkdEWjRiT3ZsdVpzd3IwUGtac29rUjF5NjRBU0VDQ05FclRYZEpacVRJd0ZxN1FtZkNLdUZsckFMdV9Pc2V3M202dl90dEVVMG9JNTfSAdgBQVVfeXFMUE1IQTZoc1RHV3BCZ29aV0pQWXZRZElKTzJvZlo5TkRrTVJsTnc5akZ6REZha2tHR1RVLTYwWjczZVJkNU9LN3Z3dGR1bHJBRkp6TjVUZUowNDJYb2F3WlEzckg4WU0xdVdVdHZETFM2MFZHdmlBcng3ZlNyYlhOOWh5UDJBWlc1OG51aFBDa3F3YkUzXzh5MXVhNXNfSHMwX1V0ZVhJSnptVnZ2M2hUZTRlaGpIa1VsU0s1amk3OVNtQVJneDlBOXI2NnhoNnBvcTdmRUNCQW5z?oc=5",
+      "date": "2026-05-29"
+    },
+    {
+      "id": "IP03",
+      "title": "El riesgo geopolítico amplifica el temor a la inflación según el BCE",
+      "category": "экономика",
+      "description": "Las advertencias del Banco Central Europeo sobre la inestabilidad global generan incertidumbre sobre el valor del dinero. Proteja su capital frente a la volatilidad con estrategias de inversión diversificadas.",
+      "trigger": "страх",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "Investing.com España",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWWZJR2pqLWlueDU5YWxZU3A3Wms4SXpUVmptbUJxNENoQUU4eUhhOU8xbl9FZUk4UWEzbjBXa3dTbFRlOG9fYXhBeVZTOHlLaXNsbGlxdHBjN3dPTFBEMlNuWkpCRVNxV0ZXbS05Um5iZmFLUjRsVkJJX29heVQ4anh5SzdZWkNVNHVNWS1QZHAzWVJvcDdpM2JmRXN1dGNTc1pNWExLRDRiTU1OOWRYV0s1aF9BaFd3aWtr?oc=5",
+      "date": "2026-05-29"
+    },
+    {
+      "id": "IP04",
+      "title": "Digital Twin Economy: la próxima revolución empresarial impulsada por la IA",
+      "category": "экономика",
+      "description": "La inteligencia artificial está transformando el modelo económico global. Descubra cómo aprovechar las nuevas tecnologías para generar ingresos pasivos en esta nueva era digital.",
+      "trigger": "возможность",
+      "urgency": "более",
+      "source_type": "топовое СМИ",
+      "source": "RRHH Digital",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQVJ4NmF4ejczTXB1VHVSNXFZWkprcU5qN1k3QXBhMWt6bWZQbjhIZXlIT250QmpkS2hSTGdXNl92WnNfNkF0VWVaOS1rUXBVNjRuekozNUZuZzhvSFkxTXhJaFdHUmtpMDN5dEVQbm1GYkVrTFFvMmYtNERsQXpxNnJTb3F1ZmZpOFBCZ0JCaEdTcnlXa0trOWVDY1lVQzR4YmNvclNYR2wwRG5UbHFUUWcyZGViVGE5THllb3IzVVBsR2hOdzA0UXZydXI1Z0xzdzRLaHRyZXFCU2x3?oc=5",
+      "date": "2026-05-29"
+    },
+    {
+      "id": "IP05",
+      "title": "Tensiones en el estrecho de Ormuz impulsan al alza los precios del petróleo",
+      "category": "экономика",
+      "description": "El conflicto en Oriente Próximo amenaza con disparar los costes de vida y la energía. Ante este panorama, es vital contar con una plataforma que permita rentabilizar sus ahorros frente a la subida de precios.",
+      "trigger": "crisis",
+      "urgency": "срочно 24-48ч",
+      "source_type": "топовое СМИ",
+      "source": "سانا",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56eGowcllWVkNTX0YwOENJdnZ4c3lJZ3hxTWZOVEdjQWFULWxyOXlIY0JmalNTY1BUQlR6bGZkVVRRZmhBOFJFTjYzOA?oc=5",
+      "date": "2026-05-28"
+    },
+    {
+      "id": "IP06",
+      "title": "El BCE actuará a tiempo para evitar que el shock energético genere inflación persistente",
+      "category": "bancos-tax",
+      "description": "Las medidas del BCE buscan frenar la pérdida de valor del dinero, pero los tiempos institucionales son lentos. Tome el control de sus finanzas personales antes de que el mercado se ajuste.",
+      "trigger": "доверие",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "Investing.com España",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOXdiZWlkUGNRMGdOMlBHdXh1NEVMeDU4WkhEc2tNLVFxUUlNc011QlpOSkRHalhxa1d2SE9qREtqU25RN0pBOWxjdkZhd1cxclN5bFpOMEtrWXNlU0hkeFdNc21tQ3VEc2tOV2E3RlRhcTVxdlVuQzA1aUhrdFBYOXFDWlo5Sk9SZ0RjUC1rSWc3dkhpandrb3N1Wk1IZ0NKeV90d256ZFpONF9ncXFUVENod29uSDVjTGFRaDhUV2VJX1d5Y19wTTBOT0s1MkZOMERNcTd3c1hFTXVi?oc=5",
+      "date": "2026-05-29"
+    },
+    {
+      "id": "IP07",
+      "title": "Iberdrola anuncia un beneficio de 21.000 millones hasta el 2028",
+      "category": "экономика",
+      "description": "Mientras los beneficios corporativos crecen, el ciudadano medio sufre por la inflación. Aprenda a invertir en los sectores que generan riqueza real y no deje que su dinero pierda valor.",
+      "trigger": "возможность",
+      "urgency": "более",
+      "source_type": "топовое СМИ",
+      "source": "La Voz de Galicia",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSGNFWTRLOF9Pam9aUmFxOXlDb0tkQ1JOS28yRG9NRVUzNThkMzh4OWZNQVFoZzlYdUNiUVVRUGI3YnJ4enJ6M1p1M3dVUzhrU3Z1RmhLem1TcFBaMjNYeVhVdy1kYkd4LVNOU0VfQ280eTdZa0dJczE4c0xEcVFfMTVJb2htb2tkcDg4S0VwNU00SUtoNkZBZkpFYmdoUVQyTnN2SzdYNmZUR3NtaUtxbDYtZUZVcmRTckdwdEtDc2RsRHpQTnJtVS1tanFNNFUySFVMRjl2aERMXzFzMlZWTnVlVEZNekdoXzVqWWxmQlQyU2lBSERwMtIBlAJBVV95cUxNSE1JUWRKNHJ6ZUoxNHdmZ3kyVkFpRENRdzVmN0MzcDRUbEY2MEEzQWlEdC1EeTJDSGdFdlROOU1zRTNiUXBhR0gzRXlXY1d6MGFYLWhlLVduX2NvbnVuYUMybW1LYzBTMUdyWHFxUzBTNVd2bWx2ZUhvZ0U0a09zSHc1Qmxjemw5eFhzRy1qU2FneTB0LWh3NDJYbEVlelNEMzBWTlBtS05XYnBlbzQ0LWFOQkZ6cW1QWlEwVlBrb29lQzN3SGxCMmZUaXlnT0JFUzJVd2IwdzZTazVLLWJWb2ZmVXVOdTJvbXVrZlJJUldVYktpc0RHbHJ1LVNnZXkzYTFicnBlZXA1QldpVTRQdV8zcDg?oc=5",
+      "date": "2026-05-29"
+    },
+    {
+      "id": "IP08",
+      "title": "EE.UU. enfrenta una nueva ola inflacionaria por la suba de los alimentos",
+      "category": "экономика",
+      "description": "La subida de precios en productos básicos es un indicador global de crisis. Es el momento de buscar fuentes de ingresos adicionales para blindar su economía doméstica.",
+      "trigger": "страх",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "Perfil",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVFptOGN6cGV2cWNhLTIybXowWmpTVnlzTWZFaUZMaTBzSnlCenk2V1pqYlIxT3BEMk9CRnlaWUVJNGlUYl83dXlQbERlS2xMaXpXT1N4LTVISm1LUmlnRzlBdmc1V1lnUHoxNDA0YlRJQzlTcWU0cUd4QXlmaV9RY1o1XzlqVUM2dVI5eDdiQkpCNDdzT2hua1ZaWW1IR3FyWW5icnN1VXpSX2tDcEp6cDFJRjFKX2FsMFd5aWZwWmZnNXUza0VlYVgxSmp4VDVCX1hRbUNoNNIB3AFBVV95cUxQZWhxQmdwcjlFX0w0LVI2VXgzVlNJVlE2aWVqZU1CbVMzRUxEaHUzbi1NbHVaNWV1c3cxbUozc3RXTUFLbjI2MlN1d1dJb09meDZ0NTVMOVZvdzJ1TG9Xa1gycHF1bUdCYTREcHBpcG5OYmFCVTV3YTFSVWFXMVdxNDBiN3h6VjlXMUxaaWdlMm0yLTRReFdyQ0IxVzN0ZmlEMFhDa2pPZDBjemFhWG9aNnJQX3lheTZGM0hacXpqemZwOEVCR2RwVnpJb3pFYTdscFR2eTJsd04wNEVI?oc=5",
+      "date": "2026-05-27"
+    },
+    {
+      "id": "IP09",
+      "title": "El PNV pide a Sánchez disolver las Cortes y convocar elecciones",
+      "category": "политика",
+      "description": "La inestabilidad política en España genera dudas sobre las futuras políticas fiscales. Asegure su capital en plataformas independientes de los vaivenes gubernamentales.",
+      "trigger": "страх",
+      "urgency": "срочно 24-48ч",
+      "source_type": "топовое СМИ",
+      "source": "Cadena SER",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX08xbDN0T0c5c1JyYU9wYXNmYTdIR3EwZGJHWXdEdGVBTTREdTE5dXhrcHRseGZXa29GOTcwZGtlT1hfZVFqTzVWYzJoa25pMzNXTjFTRHVVRVNSdlQwUUNqdnlvbmhDbm1nSm1kMXNCMTY0UmJhdGkzZFo4QzI3V1lOck4zSDZ5U0RYVjk3bXZ1cF9NVVBSbmJ0WUlxWjctc3pFbnBJdUlZLWU2eFhvdGZndUN0ZTBwdkdlVHdqUmdLVlJYejA3S2pwR0FnUdIB4gFBVV95cUxNY3BnOXRLUkthSTJJTlNMUWxOSGxKMjVVYW1DVVJvcjViY2lONDQzazV1S2tid0FGMHE0dDc3YVRTdjFFZk04WWdpLTl3QjkzTlJBa0JEd011b2ljd25tRGFrU3NZMEpKeDVONFBVOWdVenl2U1pNa1N2a0xfcEw1c2thWk1DcGUwLURsOW9uUU5lMzRyaThwOHJESUptNzU2VWRvR0FjRENYUVlCTGY0OE51RG1uVC11QnZjQ0JBc212aXg0QTJOQ2IxaFZzeEN4eGl0a25yMDhSODEtdkNLSjZR?oc=5",
+      "date": "2026-05-28"
+    },
+    {
+      "id": "IP10",
+      "title": "Junts espera que Sánchez convoque elecciones",
+      "category": "политика",
+      "description": "El bloqueo político puede afectar la confianza de los inversores y la economía nacional. Proteja sus ahorros frente a la incertidumbre política con inversiones estratégicas.",
+      "trigger": "страх",
+      "urgency": "срочно 24-48ч",
+      "source_type": "топовое СМИ",
+      "source": "EL PAÍS",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaHFhVVJnWExRRE9fUE5kRHJZN0RFYzFEVFoydDVVREYxVzFHWmpXZDR3NVAtU3lUajNqdzVaQmpxa2ZUbjdRV2wzZGZNWWJmenJxZVV0WDRWUkl6SlRGVUVOS2sxNFJnQWZTbWZiZUJLU21zTjViMDBGT0pJUkVfdkgzMDJiVmJ2Mmp0RW5ydEplUThI0gGoAUFVX3lxTE1FWVNISF9fTENEbDRJVmthZFJkUWwwcHVTVUV6QldHeW5iX1dtbVdRYjJ5ZTFTS0JEN1dCTjNrbF9IZWhfQ1lCNG5fdGRYOVZrcEQ0RmNJRHNuLXNUaEZ4SVJfamxVYXhPdkJxXzE2Z0hONVVaaVB4bHpMOWljR2d3YU95RVVFMk1SSTRhMmUxR3dJTlM0TGU4LWhaRmlDTXhZT0FYdnJYUA?oc=5",
+      "date": "2026-05-29"
+    },
+    {
+      "id": "IP11",
+      "title": "Bailey del BOE advierte que tasas podrían subir por inflación",
+      "category": "bancos-tax",
+      "description": "La subida de tipos de interés es una realidad global que afecta a sus préstamos y ahorros. Prepárese para un entorno de tipos altos optimizando su cartera de inversión.",
+      "trigger": "crisis",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "Investing.com México - Finanzas, Bolsa y Forex",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ2NJSnVvR2N0ak0zUGRjZTR0eFlaSkRfUm5KZHZxWHVYMjhOUEk2RXpxanVZdmxaRHk0V0JEeDZlUU5lQ1JMTGctY3R3cjhJcGtjSUpQQ2FHVkN2TGs2SXFmdTJwbnZmTnJ4ZXVUczJ1V0djM25rY0lfTmJEZFV5aTA1cU9tdjZ2SW52VElYZ0M4cC1HQ2h0c09BVVhTN1FITnk2RlFTZjRJaXdGQUJNUVNn?oc=5",
+      "date": "2026-05-29"
+    },
+    {
+      "id": "IP12",
+      "title": "Barcelona acogerá en julio la 6ª edición del Space Economy Congress",
+      "category": "экономика",
+      "description": "La economía espacial es el nuevo sector de crecimiento exponencial. Acceda a las oportunidades de inversión que están marcando el futuro de la economía global.",
+      "trigger": "возможность",
+      "urgency": "более",
+      "source_type": "топовое СМИ",
+      "source": "Interempresas Media",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTUFHdXVrczZDTDRxYW1TZnRidlhiNTZ0OTgwRmhUQ21xcVFBbnhJMXh4ZHZiTGRNUXlfOXo4VG15U2JSRldfN3d4dHdGd3puTkNQTG0xTEdpR0xEVzdWM1lXdGRVNnIyZlNmSEtIYkVWT0VLQ2RaaHFWYUtCbXkyUWV5U0J2MmxHR09XMUFueGJYX3N2cTQ4aDBqU0V1MldvRWNkOTFrSy04eHF2eExqV19RMjhEWk9VZVN6Yw?oc=5",
+      "date": "2026-05-27"
+    },
+    {
+      "id": "IP13",
+      "title": "Médicos de media España dejarán de hacer horas extra en protesta",
+      "category": "соцсети",
+      "description": "La crisis en los servicios públicos refleja un agotamiento del sistema actual. No dependa exclusivamente de los beneficios estatales; tome las riendas de su futuro financiero.",
+      "trigger": "crisis",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "EL PAÍS",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRTVGd18zRmpKOTBRbjBWSW9jekF5YWZlbjNubk9aSndnT2Y2M1NJZnJrVWRWS0NqbkE5endzR2wzNk1mUXN2Ny1DcG5RdDg4MXNCTFplT3JPNENQSm1wZkhUYzNHNWl0d0VsbWxRMEg0U0dSQmdiZ0x1Y1pYejZ4T2Z5TWJPYWJLZHdNOXdnVm93MEJFVVVsazg1UTFQNzd5SF9mVy0xbkFSZ2MzdmxkVi1TOVZUZF9aVEJKbkYxRkJKdGxheXBaUFg5SlBvQ2lGR3BpeWxna2d1ZTUtUjNDOW9uY9IB9wFBVV95cUxQX0c0c2JTT3ItSXN1akdGZmhJcE54RVJJSEtDVGJtVlc0V1VGcHhib0VLb0ljRU1FQTBpeV9ZZXNUMnBBWlM3WWQ4R2dHRmVBeDBLTzN0T1gzYXVzRFotUFhhZVF2TkNWbUNnVExZUEFKNnp1YVF3OUFrUWlxRmpOdmNOUUJKYUNDZlBjeFBEZXFxYzhnTnhiS2R0VUs5OGJ0U1EzU3pvMmZUdXI1UWl4Z19FckdzbVJ2eWhtODRlenlKQURuVEMwT3J3T2xBRVRFLWN2WVpqRFRlZWlsWWtwWUJhM0JLbzNWc2N4TXFzTm1pelMzdVJz?oc=5",
+      "date": "2026-05-29"
+    },
+    {
+      "id": "IP14",
+      "title": "Lagarde advierte de que la independencia de la Fed sigue amenazada",
+      "category": "bancos-tax",
+      "description": "La tensión entre la política y los bancos centrales pone en riesgo la estabilidad del mercado. Diversifique sus activos para evitar pérdidas ante posibles cambios en la política monetaria.",
+      "trigger": "страх",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "Investing.com España",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdTNGWXlmdkQ2SFRjUVQxVkI4RER6NFpZTkx6dGhZOVhQbTJZVjI5eW01ZWZaWGxmaFBMWlJvS0F5S2txNEIyUHJfVGVKY1BiMHZNTnVjVkQ4eXVDbE1LWVZXYnpGUzVsV091OWgzek1RREF6QUM4UmtLajEwUDJqNm9IRXFhMEpTSlVMc18xejNTRUgtQUh6NHlBYlJ5UGZod1Z2YXZEb2t5djh2aUIzM2dmVDI2LU1fUlJ0UXhPcw?oc=5",
+      "date": "2026-05-28"
+    },
+    {
+      "id": "IP15",
+      "title": "EE.UU. e Irán intercambian nuevos ataques; 5 claves en Wall Street",
+      "category": "экономика",
+      "description": "Los conflictos internacionales impactan directamente en los mercados financieros. Descubra cómo aprovechar la volatilidad para obtener beneficios en lugar de sufrir pérdidas.",
+      "trigger": "возможность",
+      "urgency": "срочно 24-48ч",
+      "source_type": "топовое СМИ",
+      "source": "Investing.com España",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUmxNRk9uTVdMZGZhaWVpVW04QnRfM2JYOTBVMjRLZzVOVDJFaGxaY0k1bTduNS1KS2ZuUkNLYmpYajB6MW93ZERVLWx3OWJleFB0REE1Uzg5eUZIbzdCdUZNZFFzR2ktV3FJN2RkUXdzY3pRNTkxUE9VN0tmMUU2RFVnR3ROYTBCM20yYk96QmJGNm05ajRqem5xbWtYZFlKWFVpaXpvb3FaTEJ3eE9FQVpfbE1MbDA?oc=5",
+      "date": "2026-05-28"
+    },
+    {
+      "id": "IP16",
+      "title": "El Banco de Canadá afirma que el sistema financiero es resistente",
+      "category": "bancos-tax",
+      "description": "A pesar de la resistencia del sistema, los riesgos siguen aumentando. Es el momento de confiar en herramientas de inversión probadas que ofrecen seguridad y rentabilidad.",
+      "trigger": "доверие",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "Investing.com España",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONkhiYW9SYm80ZE42a0llTEgzb2h6eUdsaUxodXZiUG5WRWtqeTYyYThCVGVrNjdTTVRoOV9FaDViQW5TNWhHUFNrOFZWNXd6N01wWjRIejBVZ191TkRFMlU3UHJqYURoQWxqb01vRFhpWllrR2hNUU1Jc01ubmRhOF9rSVdic2ZkcDZhWGJRalFhTXd2Z1pXZUZKV01XOE5PeXQ4Zm1HUFZtc2Fkak5uZ0hSWVZqRFdMOFJLRjdmVzNBb2tFdFJhYVFpVEs1MGFwNGRHNjhOWWNPTklpNjhDQjVhYkpkSjg?oc=5",
+      "date": "2026-05-28"
+    }
+  ],
+  "angles": [
+    {
+      "id": "A01",
+      "inforeason_id": "IP01",
+      "angle": "El Euríbor sube, tu hipoteca también: no dejes que el banco devore tus ahorros, haz que trabajen para ti desde casa.",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Страх потерять сбережения / рост расходов",
+      "creative_type": "новостной",
+      "priority": "A"
+    },
+    {
+      "id": "A02",
+      "inforeason_id": "IP02",
+      "angle": "Tu pensión pierde valor cada día por la inflación: recupera tu poder adquisitivo con este método de inversión pasiva.",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Маленькие пенсии / инфляция",
+      "creative_type": "эмоциональный",
+      "priority": "A"
+    },
+    {
+      "id": "A03",
+      "inforeason_id": "IP03",
+      "angle": "El BCE advierte: el dinero pierde valor. ¿Vas a quedarte de brazos cruzados mientras tus ahorros se evaporan?",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Страх потерять сбережения",
+      "creative_type": "разоблачение",
+      "priority": "B"
+    },
+    {
+      "id": "A04",
+      "inforeason_id": "IP04",
+      "angle": "La IA ha cambiado las reglas del juego. Descubre cómo los ciudadanos españoles ya generan ingresos extra usando el 'Digital Twin'.",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Желание быстрого дохода",
+      "creative_type": "новостной",
+      "priority": "A"
+    },
+    {
+      "id": "A05",
+      "inforeason_id": "IP05",
+      "angle": "El petróleo sube y tu cesta de la compra también. Convierta el caos económico en su oportunidad de ingresos.",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Рост цен / инфляция",
+      "creative_type": "эмоциональный",
+      "priority": "B"
+    },
+    {
+      "id": "A06",
+      "inforeason_id": "IP06",
+      "angle": "El BCE va demasiado lento para salvar tus ahorros. Toma el control total de tus finanzas antes de la próxima caída.",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Страх потери / недоверие банкам",
+      "creative_type": "разоблачение",
+      "priority": "B"
+    },
+    {
+      "id": "A07",
+      "inforeason_id": "IP07",
+      "angle": "Iberdrola gana miles de millones mientras tu sueldo no sube. Aprende a invertir como los grandes y deja de ser solo un espectador.",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Маленькие доходы",
+      "creative_type": "личная история",
+      "priority": "A"
+    },
+    {
+      "id": "A08",
+      "inforeason_id": "IP08",
+      "angle": "La crisis de los alimentos en EE.UU. es el presagio de lo que viene a España. Prepárate y blinda tu economía hoy mismo.",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Страх кризиса",
+      "creative_type": "новостной",
+      "priority": "C"
+    },
+    {
+      "id": "A09",
+      "inforeason_id": "IP09",
+      "angle": "Inestabilidad política en España: no dejes que el gobierno decida el futuro de tu dinero. Sé independiente.",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Страх потерять сбережения",
+      "creative_type": "эмоциональный",
+      "priority": "B"
+    },
+    {
+      "id": "A10",
+      "inforeason_id": "IP10",
+      "angle": "El bloqueo político congela la economía. Protege tu capital de la incertidumbre con inversiones seguras fuera del sistema tradicional.",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Страх потерять сбережения",
+      "creative_type": "новостной",
+      "priority": "B"
+    },
+    {
+      "id": "A11",
+      "inforeason_id": "IP11",
+      "angle": "Tasas históricamente altas: ¿Te están ahogando las deudas? Cambia tu situación financiera con nuestro sistema de inversión inteligente.",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Кредиты / маленькие доходы",
+      "creative_type": "эмоциональный",
+      "priority": "A"
+    },
+    {
+      "id": "A12",
+      "inforeason_id": "IP12",
+      "angle": "La economía espacial ya está aquí. ¿Te vas a perder la próxima ola de riqueza mundial?",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Желание пассивного дохода",
+      "creative_type": "новостной",
+      "priority": "C"
+    },
+    {
+      "id": "A13",
+      "inforeason_id": "IP13",
+      "angle": "Cómo logré dejar mi trabajo estresante y vivir de ingresos pasivos mientras el sistema público se desmorona.",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Маленькие пенсии / неуверенность в будущем",
+      "creative_type": "личная история",
+      "priority": "A"
+    },
+    {
+      "id": "A14",
+      "inforeason_id": "IP14",
+      "angle": "Lagarde admite el peligro: el mercado está en riesgo. Diversifica tus ahorros hoy o lamenta las pérdidas mañana.",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Страх потери",
+      "creative_type": "новостной",
+      "priority": "B"
+    },
+    {
+      "id": "A15",
+      "inforeason_id": "IP15",
+      "angle": "Wall Street tiembla por el conflicto, pero los inversores inteligentes están ganando dinero. Descubre cómo lo hacen.",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Желание дохода",
+      "creative_type": "разоблачение",
+      "priority": "A"
+    },
+    {
+      "id": "A16",
+      "inforeason_id": "IP16",
+      "angle": "Los bancos dicen que el sistema es 'resistente', pero tú sabes la verdad. Asegura tu futuro con herramientas que realmente funcionan.",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Недоверие банкам",
+      "creative_type": "разоблачение",
+      "priority": "B"
+    },
+    {
+      "id": "A17",
+      "inforeason_id": "IP01",
+      "angle": "Cansado de que el Euríbor suba mientras tu pensión sigue igual? Hay una forma de ganar extra cada mes.",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Маленькие пенсии",
+      "creative_type": "личная история",
+      "priority": "A"
+    },
+    {
+      "id": "A18",
+      "inforeason_id": "IP02",
+      "angle": "Inflación al 3,2%: te están robando dinero silenciosamente. Detén el robo con nuestro sistema automatizado.",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Инфляция",
+      "creative_type": "разоблачение",
+      "priority": "A"
+    },
+    {
+      "id": "A19",
+      "inforeason_id": "IP04",
+      "angle": "Mi historia: pasé de ahorrar céntimos a generar ingresos pasivos gracias a la IA. Te enseño cómo empecé.",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Желание пассивного дохода",
+      "creative_type": "личная история",
+      "priority": "A"
+    },
+    {
+      "id": "A20",
+      "inforeason_id": "IP07",
+      "angle": "Por qué las grandes empresas siempre ganan mientras tú pierdes. Es hora de copiar sus estrategias de inversión.",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Страх потери / жадность",
+      "creative_type": "разоблачение",
+      "priority": "B"
+    },
+    {
+      "id": "A21",
+      "inforeason_id": "IP09",
+      "angle": "Elecciones en España: el dinero teme a la incertidumbre. Protege tus ahorros ahora mismo.",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Страх потерять сбережения",
+      "creative_type": "новостной",
+      "priority": "B"
+    },
+    {
+      "id": "A22",
+      "inforeason_id": "IP11",
+      "angle": "Suben las tasas, sube todo. No dejes que el coste de vida te supere, invierte y gana la batalla.",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Рост цен",
+      "creative_type": "эмоциональный",
+      "priority": "B"
+    },
+    {
+      "id": "A23",
+      "inforeason_id": "IP13",
+      "angle": "El sistema actual te fallará al jubilarte. Construye tu propia red de seguridad financiera desde hoy.",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Маленькие пенсии",
+      "creative_type": "эмоциональный",
+      "priority": "A"
+    },
+    {
+      "id": "A24",
+      "inforeason_id": "IP15",
+      "angle": "Conflicto global = oportunidad de oro. Cómo convertir el pánico de Wall Street en tu beneficio personal.",
+      "offer_link": "https://invest-platform.es/start",
+      "pain": "Желание быстрого дохода",
+      "creative_type": "новостной",
+      "priority": "C"
+    }
+  ],
+  "headlines": [
+    {
+      "angle_id": "A01",
+      "text": "¿Tu hipoteca te deja sin ahorros?",
+      "format": "pregunta",
+      "length": 33
+    },
+    {
+      "angle_id": "A01",
+      "text": "¡El Euríbor está devorando tu cuenta bancaria!",
+      "format": "shock",
+      "length": 46
+    },
+    {
+      "angle_id": "A01",
+      "text": "Haz que tu dinero trabaje para ti mientras duermes.",
+      "format": "cita",
+      "length": 51
+    },
+    {
+      "angle_id": "A02",
+      "text": "¿Sabes cuánto valor pierde tu pensión hoy?",
+      "format": "pregunta",
+      "length": 42
+    },
+    {
+      "angle_id": "A02",
+      "text": "Tu pensión no llegará al final del mes.",
+      "format": "shock",
+      "length": 39
+    },
+    {
+      "angle_id": "A02",
+      "text": "Recupera el poder de compra con 15 minutos al día.",
+      "format": "cifra",
+      "length": 50
+    },
+    {
+      "angle_id": "A03",
+      "text": "¿Vas a ver cómo tus ahorros desaparecen?",
+      "format": "pregunta",
+      "length": 40
+    },
+    {
+      "angle_id": "A03",
+      "text": "El BCE ha confirmado lo peor para tus ahorros.",
+      "format": "shock",
+      "length": 46
+    },
+    {
+      "angle_id": "A03",
+      "text": "Evita que la inflación se lleve el 10% de tu capital.",
+      "format": "cifra",
+      "length": 53
+    },
+    {
+      "angle_id": "A04",
+      "text": "¿Conoces el secreto del 'Digital Twin'?",
+      "format": "pregunta",
+      "length": 39
+    },
+    {
+      "angle_id": "A04",
+      "text": "La IA está regalando dinero a los españoles.",
+      "format": "shock",
+      "length": 44
+    },
+    {
+      "angle_id": "A04",
+      "text": "Genera 500€ diarios con IA, como lo hace este usuario.",
+      "format": "cifra",
+      "length": 54
+    },
+    {
+      "angle_id": "A05",
+      "text": "¿Te ahogan los precios del supermercado?",
+      "format": "pregunta",
+      "length": 40
+    },
+    {
+      "angle_id": "A05",
+      "text": "Los precios no dejarán de subir, pero tú sí ganarás.",
+      "format": "shock",
+      "length": 52
+    },
+    {
+      "angle_id": "A05",
+      "text": "Convierte tus gastos de comida en ingresos extra.",
+      "format": "cita",
+      "length": 49
+    },
+    {
+      "angle_id": "A06",
+      "text": "¿Confías realmente en que tu banco te salve?",
+      "format": "pregunta",
+      "length": 44
+    },
+    {
+      "angle_id": "A06",
+      "text": "El BCE llegará tarde para rescatar tu dinero.",
+      "format": "shock",
+      "length": 45
+    },
+    {
+      "angle_id": "A06",
+      "text": "Toma 100% de control sobre tus finanzas ahora.",
+      "format": "cifra",
+      "length": 46
+    },
+    {
+      "angle_id": "A07",
+      "text": "¿Por qué ellos ganan millones y tú no?",
+      "format": "pregunta",
+      "length": 38
+    },
+    {
+      "angle_id": "A07",
+      "text": "Iberdrola se enriquece mientras tú pierdes dinero.",
+      "format": "shock",
+      "length": 50
+    },
+    {
+      "angle_id": "A07",
+      "text": "Copia las estrategias de inversión de los grandes.",
+      "format": "cita",
+      "length": 50
+    },
+    {
+      "angle_id": "A08",
+      "text": "¿Estás listo para la crisis que viene a España?",
+      "format": "pregunta",
+      "length": 47
+    },
+    {
+      "angle_id": "A08",
+      "text": "Lo que ocurrió en EE.UU. ya está en España.",
+      "format": "shock",
+      "length": 43
+    },
+    {
+      "angle_id": "A08",
+      "text": "Blinda tu economía en 3 sencillos pasos.",
+      "format": "cifra",
+      "length": 40
+    },
+    {
+      "angle_id": "A09",
+      "text": "¿Dejarás que el gobierno decida tu futuro?",
+      "format": "pregunta",
+      "length": 42
+    },
+    {
+      "angle_id": "A09",
+      "text": "La inestabilidad política vaciará tus bolsillos.",
+      "format": "shock",
+      "length": 48
+    },
+    {
+      "angle_id": "A09",
+      "text": "Sé independiente: invierte más allá del sistema.",
+      "format": "cita",
+      "length": 48
+    },
+    {
+      "angle_id": "A10",
+      "text": "¿Tus ahorros están seguros ante el bloqueo?",
+      "format": "pregunta",
+      "length": 43
+    },
+    {
+      "angle_id": "A10",
+      "text": "El sistema tradicional está colapsando.",
+      "format": "shock",
+      "length": 39
+    },
+    {
+      "angle_id": "A10",
+      "text": "Protege tu capital fuera de los bancos tradicionales.",
+      "format": "cita",
+      "length": 53
+    },
+    {
+      "angle_id": "A11",
+      "text": "¿Las deudas te impiden dormir tranquilo?",
+      "format": "pregunta",
+      "length": 40
+    },
+    {
+      "angle_id": "A11",
+      "text": "Las tasas históricas están destruyendo tu hogar.",
+      "format": "shock",
+      "length": 48
+    },
+    {
+      "angle_id": "A11",
+      "text": "Cambia tu situación financiera con este sistema.",
+      "format": "cita",
+      "length": 48
+    },
+    {
+      "angle_id": "A12",
+      "text": "¿Te vas a quedar fuera de la riqueza mundial?",
+      "format": "pregunta",
+      "length": 45
+    },
+    {
+      "angle_id": "A12",
+      "text": "La economía espacial ya mueve billones.",
+      "format": "cifra",
+      "length": 39
+    },
+    {
+      "angle_id": "A12",
+      "text": "La próxima ola de riqueza está aquí.",
+      "format": "intrig",
+      "length": 36
+    },
+    {
+      "angle_id": "A13",
+      "text": "¿Quieres dejar tu jefe y vivir de ingresos pasivos?",
+      "format": "pregunta",
+      "length": 51
+    },
+    {
+      "angle_id": "A13",
+      "text": "El sistema público se desmorona y tú lo sabes.",
+      "format": "shock",
+      "length": 46
+    },
+    {
+      "angle_id": "A13",
+      "text": "Cómo viví mi libertad financiera empezando de cero.",
+      "format": "cita",
+      "length": 51
+    },
+    {
+      "angle_id": "A14",
+      "text": "¿Qué pasa si Lagarde tiene razón?",
+      "format": "pregunta",
+      "length": 33
+    },
+    {
+      "angle_id": "A14",
+      "text": "El mercado está al borde del colapso total.",
+      "format": "shock",
+      "length": 43
+    },
+    {
+      "angle_id": "A14",
+      "text": "Diversifica en 24 horas o lamenta las pérdidas.",
+      "format": "cifra",
+      "length": 47
+    },
+    {
+      "angle_id": "A15",
+      "text": "¿Sufres mientras Wall Street gana dinero?",
+      "format": "pregunta",
+      "length": 41
+    },
+    {
+      "angle_id": "A15",
+      "text": "Wall Street tiembla, pero tú puedes ganar.",
+      "format": "shock",
+      "length": 42
+    },
+    {
+      "angle_id": "A15",
+      "text": "Aprende cómo invierten los que nunca pierden.",
+      "format": "cita",
+      "length": 45
+    },
+    {
+      "angle_id": "A16",
+      "text": "¿Crees que los bancos te dicen la verdad?",
+      "format": "pregunta",
+      "length": 41
+    },
+    {
+      "angle_id": "A16",
+      "text": "Los bancos mienten: tu dinero no está seguro.",
+      "format": "shock",
+      "length": 45
+    },
+    {
+      "angle_id": "A16",
+      "text": "Usa las herramientas que realmente funcionan.",
+      "format": "cita",
+      "length": 45
+    },
+    {
+      "angle_id": "A17",
+      "text": "¿Harto de que el Euríbor suba y tú nada?",
+      "format": "pregunta",
+      "length": 40
+    },
+    {
+      "angle_id": "A17",
+      "text": "Tu pensión está estancada mientras todo sube.",
+      "format": "shock",
+      "length": 45
+    },
+    {
+      "angle_id": "A17",
+      "text": "Gana un sueldo extra cada mes sin trabajar.",
+      "format": "cifra",
+      "length": 43
+    },
+    {
+      "angle_id": "A18",
+      "text": "¿Sabías que te están robando dinero?",
+      "format": "pregunta",
+      "length": 36
+    },
+    {
+      "angle_id": "A18",
+      "text": "La inflación al 3,2% destruye tus ahorros.",
+      "format": "cifra",
+      "length": 42
+    },
+    {
+      "angle_id": "A18",
+      "text": "Detén el robo silencioso del sistema ahora.",
+      "format": "shock",
+      "length": 43
+    },
+    {
+      "angle_id": "A19",
+      "text": "¿Cómo pasar de ahorrar céntimos a vivir bien?",
+      "format": "pregunta",
+      "length": 45
+    },
+    {
+      "angle_id": "A19",
+      "text": "La IA me permitió dejar de ahorrar céntimos.",
+      "format": "cita",
+      "length": 44
+    },
+    {
+      "angle_id": "A19",
+      "text": "Te enseño cómo pasé a generar ingresos pasivos.",
+      "format": "intrig",
+      "length": 47
+    },
+    {
+      "angle_id": "A20",
+      "text": "¿Por qué ellos ganan y tú siempre pierdes?",
+      "format": "pregunta",
+      "length": 42
+    },
+    {
+      "angle_id": "A20",
+      "text": "Es hora de copiar a los grandes inversores.",
+      "format": "cita",
+      "length": 43
+    },
+    {
+      "angle_id": "A20",
+      "text": "Deja de perder y empieza a ganar como ellos.",
+      "format": "shock",
+      "length": 44
+    },
+    {
+      "angle_id": "A21",
+      "text": "¿Temes por tu dinero tras las elecciones?",
+      "format": "pregunta",
+      "length": 41
+    },
+    {
+      "angle_id": "A21",
+      "text": "Las elecciones son una trampa para tus ahorros.",
+      "format": "shock",
+      "length": 47
+    },
+    {
+      "angle_id": "A21",
+      "text": "Protege tus ahorros antes de que sea tarde.",
+      "format": "intrig",
+      "length": 43
+    },
+    {
+      "angle_id": "A22",
+      "text": "¿Te supera el coste de la vida hoy?",
+      "format": "pregunta",
+      "length": 35
+    },
+    {
+      "angle_id": "A22",
+      "text": "No dejes que los precios ganen la batalla.",
+      "format": "shock",
+      "length": 42
+    },
+    {
+      "angle_id": "A22",
+      "text": "Gana dinero invirtiendo contra la inflación.",
+      "format": "cita",
+      "length": 44
+    },
+    {
+      "angle_id": "A23",
+      "text": "¿Qué harás cuando el sistema te falle?",
+      "format": "pregunta",
+      "length": 38
+    },
+    {
+      "angle_id": "A23",
+      "text": "Tu jubilación será un desastre si no actúas.",
+      "format": "shock",
+      "length": 44
+    },
+    {
+      "angle_id": "A23",
+      "text": "Construye tu red de seguridad desde hoy.",
+      "format": "intrig",
+      "length": 40
+    },
+    {
+      "angle_id": "A24",
+      "text": "¿Cómo convertir el pánico en oro?",
+      "format": "pregunta",
+      "length": 33
+    },
+    {
+      "angle_id": "A24",
+      "text": "El conflicto global es tu oportunidad de oro.",
+      "format": "shock",
+      "length": 45
+    },
+    {
+      "angle_id": "A24",
+      "text": "Benefíciate del pánico en Wall Street ahora.",
+      "format": "intrig",
+      "length": 44
+    }
+  ],
+  "recommendations": [
+    {
+      "angle_id": "A17",
+      "rationale": "Идеальное попадание в боль ЦА 35+ через актуальный рост Euribor. Прямая связь между потерей денег и предложением решения создает сильный призыв к действию.",
+      "freshness": "высокая",
+      "trigger_strength": "высокая",
+      "offer_fit": "высокий"
+    },
+    {
+      "angle_id": "A18",
+      "rationale": "Сильный эмоциональный триггер 'кражи' денег инфляцией. Тема понятна каждому, кто видит рост цен в магазинах, что делает оффер максимально релевантным.",
+      "freshness": "средняя",
+      "trigger_strength": "высокая",
+      "offer_fit": "высокий"
+    },
+    {
+      "angle_id": "A15",
+      "rationale": "Использование новостного хайпа о конфликте для создания контраста между паникующим рынком и 'умным' инвестором. Отличный способ привлечь внимание через FOMO.",
+      "freshness": "высокая",
+      "trigger_strength": "высокая",
+      "offer_fit": "средний"
+    },
+    {
+      "angle_id": "A19",
+      "rationale": "Личная история успеха в сочетании с трендом на ИИ вызывает доверие и любопытство. Хорошо работает на аудиторию, которая ищет современные способы заработка.",
+      "freshness": "высокая",
+      "trigger_strength": "средняя",
+      "offer_fit": "высокий"
+    },
+    {
+      "angle_id": "A23",
+      "rationale": "Бьет в главный страх ЦА 35+ — несостоятельность пенсионной системы. Тема кризиса медицины усиливает ощущение нестабильности и необходимость личной 'подушки'.",
+      "freshness": "средняя",
+      "trigger_strength": "высокая",
+      "offer_fit": "высокий"
+    }
+  ],
+  "risks": [
+    {
+      "inforeason_id": "IP01",
+      "legal": "низкий",
+      "platform_ban": "низкий",
+      "audience_negative": "низкий",
+      "reputation": "средний",
+      "expiry": "неделя",
+      "note": "Актуальная экономическая новость (еврооблигации), но требует аккуратного оформления, чтобы не звучать как панико-трейдинг."
+    },
+    {
+      "inforeason_id": "IP02",
+      "legal": "низкий",
+      "platform_ban": "низкий",
+      "audience_negative": "низкий",
+      "reputation": "средний",
+      "expiry": "неделя",
+      "note": "Трендовая тема инфляции. Риск в том, что призыв к инвестициям может быть расценен как финансовая рекомендация, если не соблюдены ограничения."
+    },
+    {
+      "inforeason_id": "IP04",
+      "legal": "средний",
+      "platform_ban": "низкий",
+      "audience_negative": "низкий",
+      "reputation": "низкий",
+      "expiry": "месяц+",
+      "note": "Технологический тренд (AI). Юридический риск низкий, но высок риск спама, если тема"
+    }
+  ],
+  "models_used": "google/gemini-3.1-flash-lite"
+}

@@ -1,0 +1,935 @@
+{
+  "geo": {
+    "code": "DE",
+    "name": "Германия",
+    "lang": "de",
+    "country": "DE",
+    "teamlead": "—"
+  },
+  "date": "2026-05-29",
+  "coverage_days": 7,
+  "raw_count": 60,
+  "prev_issue": "",
+  "inforeasons": [
+    {
+      "id": "IP01",
+      "title": "6000 Euro Förderung: Wer am meisten von der E-Auto-Prämie profitiert",
+      "category": "банки-налоги",
+      "description": "В Германии обсуждается субсидирование электромобилей. Информация о размере выплат (6000 евро) и категориях получателей может привлечь внимание тех, кто планирует обновление автопарка или рассматривает государственные выплаты как часть финансового планирования.",
+      "trigger": "деньги",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "WELT",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTG5NRnI4NWNlTGZpMnA4MUY1eWh3UXNBTGtXZmZGZFAtdkh1d2dhUHJsMXV0NkFmdGJxcVZhSGZ0WC1hcEtCeDZ4WUV0LWFlTFlUVVRObjJtNjMzTk55MDM5dFh1eU9QYkVYY1ZYckY0WFRwazgzRTQzbm1CMTRJeXBCeThfbjk3NkllN21JdXdwQXhELVdEVXQ3SXVSaGtyREFBS195bUVYX29sX0twRFdJRVhrZEdPQnJTX2k5LUNQVHE5RFBhejJoQ2NIWm8?oc=5",
+      "date": "2026-05-29"
+    },
+    {
+      "id": "IP02",
+      "title": "Reformdebatte - Unions-Fraktionsvize Stegemann: \"Auch Eigenheim und Vermögen bei Pflege heranziehen\"",
+      "category": "банки-налоги",
+      "description": "Политический дискуссионный повод о возможном изменении правил финансирования социальной помощи. Это вызывает страх потери накоплений и активов у аудитории 35+, особенно у владельцев недвижимости.",
+      "trigger": "страх",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "Deutschlandfunk",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRU5vUjVOQnhaZnlYaG9MRHlCLXd6MlhKc2hyNW0zNXdvckh5RjRTTFhBUkx3SV9fN1lPUXQ1ZVU0S2p1dFNsS2ZLWnlNZ1ZCVkxxQ1BKUERYQXpvSWNfUDcxejB2dTlTQl9ScTE4dWRwUVg3SndjZ0V2cmdBSHRJTHg2cGQ3VnB3UnBDc3hxeUduQTZ5OWJGUEdqa1FubmpueFlTbUtMNkhCaXMyTjFUblVMSkROZFBJWGRkUExBZw?oc=5",
+      "date": "2026-05-28"
+    },
+    {
+      "id": "IP03",
+      "title": "„Make Economy Great Again“: „Das wird dazu führen, dass Staaten Sparer über die Inflation schleichend enteignen\"",
+      "category": "экономика",
+      "description": "Статья в WELT критикует экономическую политику, связывая её с рисками для сбережений граждан. Это прямой триггер страха потери капитала из-за инфляции и государственных решений.",
+      "trigger": "страх",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "WELT",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNbUgtMGFPREpud29LY3phUW9NLXZIcDRfUkpCNC1VenlJZWFaV2IwRFVlWFY5bWlkbkM0RTQ5eWNCRUlWcWQwNnJWUi1WWDk0TXVsSDZwYXZtTEpubUUxOG1TajE0T1hoWUs5Zjh4ZGFOd3Y5dThTTlFfY0lGbjBnVWZfZjA5cG12VkF6TDJHNnhwcVN3TURyZXRVVFBmTjB0cENvNGhxZUI3cmFhaV90Ri1FbGlxMXFTNFZBeHoxM3JaYUdfU1JDUWc5TDJPMUhPdzJ6dTlYUEpJLXJrVlZ3bEJwM21qd09pN016S2NaVVhuUS1ObDljVWNCNml3TDFnd0w5Yw?oc=5",
+      "date": "2026-05-28"
+    },
+    {
+      "id": "IP04",
+      "title": "BoE-Gouverneur Bailey warnt vor Zinserhöhungen bei hartnäckiger Inflation",
+      "category": "экономика",
+      "description": "Новости из Великобритании о росте ключевой ставки из-за инфляции. Для немецкой аудитории это сигнал о глобальных экономических рисках и необходимости пересмотра стратегии сбережений.",
+      "trigger": "кризис",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "Investing.com Deutsch",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQWJ4U0hqNElsRURvSzdLQldKN0E3MllkSWRwdWQ5MGhJRFNVNEZ3VDJnUl9QbEhWb2pzQVNjd2pyTnV1YVJldnlWRmYyYnRwU1BiUVhGdUhRSlBHTmJaaFRHYnFnSlBDQ2I4cUFlb1pFWjI3alZrV25fTl9ULWdPOEY2NnFkZnlOWF9xT2Z3RkVKcmZzZUUzSGxIckxvOTR1U3BBc3Y2aXRXSC1kaUVKYWZyZ1U3dDJTaFVSbFE1dXI?oc=5",
+      "date": "2026-05-29"
+    },
+    {
+      "id": "IP05",
+      "title": "EZB-Umfrage: Geopolitische Risiken schüren Inflationsängste der Verbraucher",
+      "category": "экономика",
+      "description": "Результаты опроса ЕЦБ показывают рост тревожности населения из-за инфляции. Это подтверждает страх перед ростом цен и падением покупательной способности.",
+      "trigger": "кризис",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "Investing.com Deutsch",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUnlVRnpINi14a2tfU2Jmb2hMaFFXRi0wMDVhbzFHOHJqallQNzFmak0tcjNycWFUNFNsWVBwRW9FS0k0UFZGUnFSdVRUNUo0X1ZJc1BnMmlDUzlqYUlKMVNmb0RFZDRjYXBHM3o2Smk0akVQbmsta3paeFRHeWwtYmpQZ2R0WmFOLXpWY18wRy1uZjM4d0czTFp6Z1BxS3hENm9lemM1T3g5T0hDNXV6TWhCNkF0b3JBZWFaMURuWFZjQQ?oc=5",
+      "date": "2026-05-29"
+    },
+    {
+      "id": "IP06",
+      "title": "Debatte um Einbeziehung von Vermögen in Pflegefinanzierung",
+      "category": "банки-налоги",
+      "description": "Обсуждение вопроса о том, нужно ли учитывать накопления граждан при расчете стоимости ухода. Это вызывает прямую тревогу за пенсионные сбережения и активы.",
+      "trigger": "страх",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "Investing.com Deutsch",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMmFrOW9JaTA3RjZDMUdUeEpwZFFjWXlKUXRKSWQ1UHVVUnRwVnNRS3QyYWZuZlM3M1RTdExwUXl1cFJyY0RLM29KY1VDQkxwcVlEZzJJQkwtRGp6Qi1pU3diQjFBaFRSWFA5NzZXb29fRzg2UVBaWlAwb2dpSlZEV0dkM05sYV9lT3NaeVVTUFAwaGNLOHFaYU15QzhkRVI1Vy1LOUM5eU9KZWR3V0E?oc=5",
+      "date": "2026-05-29"
+    },
+    {
+      "id": "IP07",
+      "title": "Goldpreis legt zu",
+      "category": "экономика",
+      "description": "Рост стоимости драгметаллов как защитного актива. Это сигнал для инвесторов искать способы сохранить деньги от инфляции и нестабильности рынка.",
+      "trigger": "кризис",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "Investing.com Deutsch",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mOUE5SGNqRWRRNUdZbDRCVFlMdFhnQ3A3SzhVRmR3bDYtR3lmWHUwYi1zaDNoYU1FN1lVQ203S1R5dU55a2dTZnZ5Z1NSeTQ4eGtVMjNKVFIzc29qZDdzTnpLNFRGV1ZBOVB3cTVua2l4Ty1CdXRJ?oc=5",
+      "date": "2026-05-29"
+    },
+    {
+      "id": "IP08",
+      "title": "Kompromiss mit SPD in Sicht?: CDU-Steuerexperte offen für höhere Reichensteuer",
+      "category": "банки-налоги",
+      "description": "Сведения о возможном повышении налогов для богатых слоев населения. Это может спровоцировать страх потери части доходов и желание перестраховаться.",
+      "trigger": "страх",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "Ntv",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORmJ3MHVYV2RRc1NOTWxQck9ZN09Mc09heDc1U19SWXFMSUJhM1dnTlliSklFejg5YmU2TWtoZ1c2MXJ0U2gyRm1Rb2RNdDFUVGNoLTdBUGZPOUh6eFVFYW5kQWxMRnZkcTY4MDJiem5KM2FJV1lYbV9jSlBxNEZWNUtTcUZBTDlnMmMxMTN1R1IyRGpPUkZmN0tB?oc=5",
+      "date": "2026-05-29"
+    },
+    {
+      "id": "IP09",
+      "title": "ROUNDUP: KI-Boom sorgt bei Dell für glänzende Geschäfte - Aktie mit Kurssprung",
+      "category": "экономика",
+      "description": "Новости о прибыльности компаний в сфере искусственного интеллекта. Это пример технологического тренда, который может стать точкой входа для инвесторов, ищущих рост капитала.",
+      "trigger": "возможность",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "Investing.com Deutsch",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbkl6T0F3MV9UMkhBbVUycllRRjBPTl9mWnJsWF9HWmVucnNYc3R0cFI2YVZKNGtveXFMLXN2MGMwYndQYmZNS2FMWGlRazBtV2hIOGtvalFZQVp2d2M1YmpUbWtwZm5nUEZJeENKTXNrZjlLZmV0dlFQYnM0emFxaVhhVDMtNDB2eEhYb2xVQ1E3OVd5NmNtczZ5S3N1MnBSNWVtbmpZaWo3Y2h3UEJLZENLbWk5QmFCZWFpdkVnalEtZmxG?oc=5",
+      "date": "2026-05-29"
+    },
+    {
+      "id": "IP10",
+      "title": "China droht EU mit Handelsuntersuchungen wegen geplanter Importbeschränkungen",
+      "category": "экономика",
+      "description": "Экономическая напряженность между Китаем и ЕС создает нестабильность на рынках. Это косвенный триггер страха перед кризисом и волатильностью.",
+      "trigger": "кризис",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "Investing.com Deutsch",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWmplTl9pMXJLZV9mRmNzZklsNnVSbmI3V1l6d1J0eTdjS2x6dFdiSDc4UHBRMFBYZkdKaWtJWGJXY1FNajNMRW94NU0yQ1I4ZmZwblFkXzlqQ21KNHVxSUVJdDktNTh4UVdTX3d6QlVqWFJJMDI0Vm5ZODg4MlViVkQzaFpoWWxDbTJiOXVyS194Wjl0Y1l2cXdMRXdpMTdLRzJxajRLRmp3dTJ1Yl9KdVRHTk4ydXhjU1hFc3RUVGhMN3ZKNmQ4?oc=5",
+      "date": "2026-05-29"
+    },
+    {
+      "id": "IP11",
+      "title": "Galeria mit Mieten für einige Filialen weiter im Rückstand",
+      "category": "экономика",
+      "description": "Сведения о финансовых проблемах крупного ритейлера (Galeria). Это пример нестабильности на рынке недвижимости и бизнеса, вызывающий недоверие к традиционным активам.",
+      "trigger": "кризис",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "Investing.com Deutsch",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUzFfNUhFckhwVG5kQVhRQnZoQmpmdEtGVUZqVE95NXB2T0hmNXdaNWM1WXNlUUptd3NYZktNLU9SVGxmNGZicUdoSkhzRzJVcGFtN195bXltUENObGtKcmZ2MktGZ29WaW1TSmVEckZER3dlOVNHNWhwN2t6ZDg5cmtRSXpYT09vSzUzbjVEZG1TQXgxTVhnSG9UaEZDQ0lkbEJRSE9VU24ydS1FSWc?oc=5",
+      "date": "2026-05-29"
+    },
+    {
+      "id": "IP12",
+      "title": "Start für Sozialplanverhandlungen bei Zalando in Erfurt",
+      "category": "экономика",
+      "description": "Объявление о начале переговоров по социальному плану в компании Zalando. Это сигнал нестабильности на рынке труда и в корпоративном секторе.",
+      "trigger": "кризис",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "Investing.com Deutsch",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSDlMSmJpdE5lUk54WEpnc1p2V0ljelNEMVFDVVB6Sm5yaU5WWXNsZW5NU2hTV3FxemluUkdRMEhmNzJQN3BGcFhZdFhmNnN0WUoxWUhSWGdSUHhZVjNZTEZJTmpUZFJRVUVKQ0NuMGczUGZ0RHRjdWllQTlWdDl3aDZScWVtcWoybGNnRDNBSng0VFBiVU5iYTh1cUpDdEhXVG13d0hCQU1XZw?oc=5",
+      "date": "2026-05-29"
+    },
+    {
+      "id": "IP13",
+      "title": "Alzheimer: Netzhautscan erkennt Erkrankung mit 80% Genauigkeit",
+      "category": "страхи",
+      "description": "Информация о новом методе ранней диагностики опасного заболевания. Это вызывает страх перед старостью и болезнями, что подталкивает к поиску решений для финансовой подушки безопасности.",
+      "trigger": "страх",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "AD HOC NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSXhJZy1MY2cyRDBEVDR6QWtEOW9kUVVXS0pHTnF2YVVhSWwzOEJjRnpDOFpjWmU3VkxsWFMxcDZOTFFiMUN3UlJHcFdZRG5IMkJCdDdPYWhtZ1ZvX1NYbmhCM1JadEVESDZ5d0F2djViZ1VGVHJ5ckFucTIyTVc0M3dsNF9ySUNfYjhTTkxCQVROazkweHVXSXpudUExNGh2YURoUGc0enlFdEtseF9kYkxLZm5LYjdQ?oc=5",
+      "date": "2026-05-28"
+    },
+    {
+      "id": "IP14",
+      "title": "Ukraine-Krieg: Selenskyj löst mit „Helden“-Einheit Eklat in Polen aus",
+      "category": "политика",
+      "description": "Политический конфликт и напряженность на границе ЕС. Это создает атмосферу нестабильности и страха, актуальных для аудитории 35+.",
+      "trigger": "страх",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "WELT",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPd1I4ckd1MVdiNm5yTnQyMUU0NTFKV194MUd4SlVJQkVTOW1NSzhMaFM1SVR2LWxrcFRXZUNTZEFRQk9CRGw3RVpjcjVESVFwOHRnUnNXRERhempUZzNzUEhZNWFyLUV4TFNnbVZtZ3BtOTZNeEFpeXBsTjZTM1JwOHQteE5jMmwxVURpNXFvVHRNal9LWWtRT216d1RrRWRWTHI4bVNUUXQyb3llbktWZS1kb2lmMWk2bVd5U2M4LTI0c2RCbkdDQXR1SHZJa3pDLVBlYzJBQnRNcF9VbWRaY1EwaklFaExPTTY3LW9CTUhMWUM4MnhjRy1UeU9BOGR2b2lETWVXSG5BQWs1?oc=5",
+      "date": "2026-05-29"
+    },
+    {
+      "id": "IP15",
+      "title": "No One’s Watching This Part of the Economy… Why?",
+      "category": "экономика",
+      "description": "Статья Wallstreet Online о скрытых или недооцененных секторах экономики. Это может привлечь внимание инвесторов, ищущих возможности для заработка в непривычных нишах.",
+      "trigger": "возможность",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "Wallstreet Online",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMWdGa2N2SGR0QlFnd01JTHo1ZE1Bd3ZjRGE0cThhR2RSOE5vWms3cTIzb3N0ZGNyUzVNVzFGb3dLa2piYVZvN0tGNEMzekx0Tnp0clNsLUJyNzFmX0JlM29GUEdMV3c3VFFYTHF4MVRGdTkzM04tR0U2UWNuNFNQc3YxeXdDU3NkeGc5c3hRSEFnUlUySkV4LUZR?oc=5",
+      "date": "2026-05-26"
+    },
+    {
+      "id": "IP16",
+      "title": "„Heute Nacht“: So klingt der neue Song von Helene Fischer",
+      "category": "селеба",
+      "description": "Новый релиз популярной певицы. Это повод для легкого эмоционального вовлечения аудитории, который можно использовать для повышения охвата и узнаваемости бренда.",
+      "trigger": "доверие",
+      "urgency": "неделя",
+      "source_type": "топовое СМИ",
+      "source": "RND.de",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWk9laHczdEgwcXZIeS1EU2hnbE9tQThpX1dzMVpVdHBZREZLVXphVzZyRUJJdjh5YmhoZEtfdUdKUk1yc3c2Sl9wQkFWUVZQakhLNm9CZG5RTG9OOWZqT0NacFA2a0duX1dQSFZYOXExa1dMS2w4YzNHVkgzZloxWEw4VmpKNFN3TlVzZW5pT1hiNXlPMVVrNkpzLVN2WVJ2TUFiNVBhXzBLYkpCTC1qR2dON3EyNlFFcG5sbw?oc=5",
+      "date": "2026-05-29"
+    }
+  ],
+  "angles": [
+    {
+      "id": "A01",
+      "inforeason_id": "IP01",
+      "angle": "Забудьте про субсидии на авто: пока правительство дает 6000 евро, инфляция съедает ваши сбережения. Заставьте эти деньги работать на вас уже сейчас.",
+      "offer_link": "https://finance-offer-germany.com/invest",
+      "pain": "Инфляция обесценивает государственные выплаты",
+      "creative_type": "новостной",
+      "priority": "A"
+    },
+    {
+      "id": "A02",
+      "inforeason_id": "IP02",
+      "angle": "Ваш дом под угрозой? Если государство решит забирать активы для оплаты ухода, вам не на что будет жить. Обезопасьте капитал через независимую платформу.",
+      "offer_link": "https://finance-offer-germany.com/safe",
+      "pain": "Страх потери недвижимости и активов из-за новых законов",
+      "creative_type": "разоблачение",
+      "priority": "A"
+    },
+    {
+      "id": "A03",
+      "inforeason_id": "IP03",
+      "angle": "Государство открыто признало: ваши накопления в банке — это мишень для инфляции. Узнайте, как сохранить капитал, пока его еще можно спасти.",
+      "offer_link": "https://finance-offer-germany.com/protect",
+      "pain": "Страх обесценивания накоплений",
+      "creative_type": "разоблачение",
+      "priority": "A"
+    },
+    {
+      "id": "A04",
+      "inforeason_id": "IP04",
+      "angle": "Банки в панике: ключевые ставки растут, а ваши сбережения тают. Выход есть — перейдите на инвестиции в активы, которые приносят доход даже при кризисе.",
+      "offer_link": "https://finance-offer-germany.com/earn",
+      "pain": "Маленький доход от депозитов в период инфляции",
+      "creative_type": "новостной",
+      "priority": "B"
+    },
+    {
+      "id": "A05",
+      "inforeason_id": "IP05",
+      "angle": "Тревога по всей Германии: опрос ЕЦБ показал, что люди теряют сон из-за цен. Перестаньте бояться, начните получать пассивный доход, превышающий уровень инфляции.",
+      "offer_link": "https://finance-offer-germany.com/passive",
+      "pain": "Тревога из-за роста цен и потери покупательной способности",
+      "creative_type": "эмоциональный",
+      "priority": "A"
+    },
+    {
+      "id": "A06",
+      "inforeason_id": "IP06",
+      "angle": "Вы всю жизнь копили на старость, а теперь эти деньги хотят отобрать? Узнайте, как скрыть свои активы от внезапных налоговых реформ.",
+      "offer_link": "https://finance-offer-germany.com/secure",
+      "pain": "Страх конфискации пенсионных сбережений",
+      "creative_type": "разоблачение",
+      "priority": "A"
+    },
+    {
+      "id": "A07",
+      "inforeason_id": "IP07",
+      "angle": "Золото растет, но вы не успеваете за рынком? Мы предлагаем более эффективный способ приумножить капитал в эпоху нестабильности.",
+      "offer_link": "https://finance-offer-germany.com/growth",
+      "pain": "Желание защитить деньги от нестабильности",
+      "creative_type": "новостной",
+      "priority": "B"
+    },
+    {
+      "id": "A08",
+      "inforeason_id": "IP08",
+      "angle": "Налог на богатство коснется каждого, кто имеет хоть какие-то сбережения. Не ждите, пока государство заберет ваше — научитесь инвестировать скрыто.",
+      "offer_link": "https://finance-offer-germany.com/tax-shield",
+      "pain": "Страх потери доходов из-за новых налогов",
+      "creative_type": "разоблачение",
+      "priority": "B"
+    },
+    {
+      "id": "A09",
+      "inforeason_id": "IP09",
+      "angle": "Пока все спят, инвесторы в ИИ зарабатывают состояния. Упустите этот шанс сейчас — и останетесь с маленькой пенсией навсегда.",
+      "offer_link": "https://finance-offer-germany.com/ai-trend",
+      "pain": "FOMO и страх упущенной выгоды",
+      "creative_type": "эмоциональный",
+      "priority": "A"
+    },
+    {
+      "id": "A10",
+      "inforeason_id": "IP10",
+      "angle": "Торговая война между ЕС и Китаем обрушит ваш пенсионный фонд. Подготовьтесь заранее, пока рынок еще не начал падение.",
+      "offer_link": "https://finance-offer-germany.com/crisis-proof",
+      "pain": "Страх потери сбережений из-за глобального кризиса",
+      "creative_type": "новостной",
+      "priority": "B"
+    },
+    {
+      "id": "A11",
+      "inforeason_id": "IP11",
+      "angle": "Крупные бренды закрываются — ваш кошелек следующий? Не надейтесь на удачу, создайте личный источник пассивного дохода прямо сейчас.",
+      "offer_link": "https://finance-offer-germany.com/stability",
+      "pain": "Страх нестабильности экономики",
+      "creative_type": "личная история",
+      "priority": "C"
+    },
+    {
+      "id": "A12",
+      "inforeason_id": "IP12",
+      "angle": "Звоночек для всех наемных работников: Zalando сокращает штат. Кто будет кормить вашу семью, если завтра уволят вас? Время создать подушку безопасности.",
+      "offer_link": "https://finance-offer-germany.com/freedom",
+      "pain": "Страх потери работы и доходов",
+      "creative_type": "эмоциональный",
+      "priority": "A"
+    },
+    {
+      "id": "A13",
+      "inforeason_id": "IP13",
+      "angle": "Болезни старости стоят дорого. Вы готовы оплатить лучшее лечение, или будете зависеть от государственной медицины? Сделайте ставку на свой капитал уже сегодня.",
+      "offer_link": "https://finance-offer-germany.com/future-proof",
+      "pain": "Страх болезней и нищеты в старости",
+      "creative_type": "эмоциональный",
+      "priority": "B"
+    },
+    {
+      "id": "A14",
+      "inforeason_id": "IP14",
+      "angle": "Мир на грани? Когда геополитика дает сбой, ваши деньги в банке под угрозой. Узнайте, как сохранить активы вне политических рисков.",
+      "offer_link": "https://finance-offer-germany.com/secure-assets",
+      "pain": "Страх потери денег из-за политической нестабильности",
+      "creative_type": "новостной",
+      "priority": "C"
+    },
+    {
+      "id": "A15",
+      "inforeason_id": "IP15",
+      "angle": "Все ищут выгоду на акциях, но богатые инвесторы смотрят в другую сторону. Узнайте секрет, который скрывают от обычных граждан.",
+      "offer_link": "https://finance-offer-germany.com/insider",
+      "pain": "Желание найти быстрый и высокий доход",
+      "creative_type": "разоблачение",
+      "priority": "A"
+    },
+    {
+      "id": "A16",
+      "inforeason_id": "IP16",
+      "angle": "Даже Хелен Фишер зарабатывает миллионы, пока вы работаете за копейки. Хотите узнать, как люди с обычным доходом строят капитал за 15 минут в день?",
+      "offer_link": "https://finance-offer-germany.com/lifestyle",
+      "pain": "Желание жить лучше и получать пассивный доход",
+      "creative_type": "личная история",
+      "priority": "C"
+    },
+    {
+      "id": "A17",
+      "inforeason_id": "IP01",
+      "angle": "Государство платит 6000 евро, но где взять остальные для достойной жизни? Инвестируйте эти деньги в систему, которая удваивает их за год.",
+      "offer_link": "https://finance-offer-germany.com/double",
+      "pain": "Нехватка денег для комфортной жизни",
+      "creative_type": "эмоциональный",
+      "priority": "B"
+    },
+    {
+      "id": "A18",
+      "inforeason_id": "IP02",
+      "angle": "История Ганса, который чуть не лишился дома из-за закона об уходе. Узнайте, как он спрятал активы и сохранил спокойствие семьи.",
+      "offer_link": "https://finance-offer-germany.com/success-story",
+      "pain": "Страх потерять нажитое имущество",
+      "creative_type": "личная история",
+      "priority": "A"
+    },
+    {
+      "id": "A19",
+      "inforeason_id": "IP03",
+      "angle": "«Скрытое ограбление»: почему ваши накопления в Sparkasse исчезают каждый день. Время взять управление финансами в свои руки.",
+      "offer_link": "https://finance-offer-germany.com/take-control",
+      "pain": "Недоверие к банкам",
+      "creative_type": "разоблачение",
+      "priority": "A"
+    },
+    {
+      "id": "A20",
+      "inforeason_id": "IP05",
+      "angle": "Вы тоже чувствуете, что денег становится меньше? Моя история о том, как я перестал бояться цен и вышел на пассивный доход в 2000 евро в месяц.",
+      "offer_link": "https://finance-offer-germany.com/my-story",
+      "pain": "Страх не справиться с инфляцией",
+      "creative_type": "личная история",
+      "priority": "A"
+    },
+    {
+      "id": "A21",
+      "inforeason_id": "IP07",
+      "angle": "Золото — это вчерашний день. Узнайте, какой актив сейчас приносит 15% годовых без необходимости физического хранения.",
+      "offer_link": "https://finance-offer-germany.com/new-gold",
+      "pain": "Желание инвестировать в надежный актив",
+      "creative_type": "новостной",
+      "priority": "B"
+    },
+    {
+      "id": "A22",
+      "inforeason_id": "IP09",
+      "angle": "Dell взлетел на ИИ, а вы все еще копите на депозите? Узнайте, как инвестировать в технологии будущего с минимальным стартовым взносом.",
+      "offer_link": "https://finance-offer-germany.com/start-now",
+      "pain": "Страх упущенных возможностей (FOMO)",
+      "creative_type": "эмоциональный",
+      "priority": "B"
+    },
+    {
+      "id": "A23",
+      "inforeason_id": "IP12",
+      "angle": "Увольнения в Zalando — это сигнал проснуться. Пока другие ищут работу, вы можете создать свой финансовый тыл. Узнайте как.",
+      "offer_link": "https://finance-offer-germany.com/independent",
+      "pain": "Страх остаться без средств к существованию",
+      "creative_type": "эмоциональный",
+      "priority": "A"
+    },
+    {
+      "id": "A24",
+      "inforeason_id": "IP15",
+      "angle": "Эту нишу игнорируют 99% инвесторов. Именно здесь скрыт ключ к богатству, о котором молчат финансовые консультанты.",
+      "offer_link": "https://finance-offer-germany.com/secret",
+      "pain": "Желание быстро заработать",
+      "creative_type": "разоблачение",
+      "priority": "A"
+    }
+  ],
+  "headlines": [
+    {
+      "angle_id": "A01",
+      "text": "Inflation frisst Ihre 6000€-Prämie: Sollen Sie tatenlos zusehen?",
+      "format": "Frage",
+      "length": 64
+    },
+    {
+      "angle_id": "A01",
+      "text": "Skandal: Der Staat schenkt Ihnen Geld, während die Inflation alles vernichtet!",
+      "format": "Schock",
+      "length": 78
+    },
+    {
+      "angle_id": "A01",
+      "text": "6000€ vom Staat: So machen Sie daraus ein echtes Vermögen.",
+      "format": "Zahl",
+      "length": 58
+    },
+    {
+      "angle_id": "A02",
+      "text": "Wird Ihr Haus bald zur Falle für das Pflegeheim?",
+      "format": "Frage",
+      "length": 48
+    },
+    {
+      "angle_id": "A02",
+      "text": "Alarm: Neue Gesetze erlauben Zugriff auf Ihr Eigenheim im Pflegefall!",
+      "format": "Schock",
+      "length": 69
+    },
+    {
+      "angle_id": "A02",
+      "text": "100% Schutz: So bleibt Ihr Vermögen sicher vor staatlichem Zugriff.",
+      "format": "Ziffer",
+      "length": 67
+    },
+    {
+      "angle_id": "A03",
+      "text": "Ist Ihr Bankkonto bald leer? Die bittere Wahrheit über die Inflation.",
+      "format": "Frage",
+      "length": 69
+    },
+    {
+      "angle_id": "A03",
+      "text": "Bank-Schock: Ihr Erspartes ist das Ziel der Inflation!",
+      "format": "Schock",
+      "length": 54
+    },
+    {
+      "angle_id": "A03",
+      "text": "Nur noch 5 Jahre? So retten Sie Ihr Kapital vor der Entwertung.",
+      "format": "Zahl",
+      "length": 63
+    },
+    {
+      "angle_id": "A04",
+      "text": "Warum Ihre Bank Ihnen beim Geldverbrennen zuschaut.",
+      "format": "Frage",
+      "length": 51
+    },
+    {
+      "angle_id": "A04",
+      "text": "Banken-Panik: Ihre Zinserträge decken nicht einmal die Inflationskosten!",
+      "format": "Schock",
+      "length": 72
+    },
+    {
+      "angle_id": "A04",
+      "text": "3 Wege, wie clevere Anleger trotz Zinsflaute Rendite machen.",
+      "format": "Zahl",
+      "length": 60
+    },
+    {
+      "angle_id": "A05",
+      "text": "Schlaflose Nächte wegen steigender Preise? Hier ist die Lösung.",
+      "format": "Frage",
+      "length": 63
+    },
+    {
+      "angle_id": "A05",
+      "text": "EZB-Schock: Millionen Deutsche verlieren ihre Kaufkraft – gehören Sie dazu?",
+      "format": "Schock",
+      "length": 75
+    },
+    {
+      "angle_id": "A05",
+      "text": "20% Rendite: So schlagen Sie die Inflation endlich dauerhaft.",
+      "format": "Zahl",
+      "length": 61
+    },
+    {
+      "angle_id": "A06",
+      "text": "Wollen Sie wirklich zusehen, wie Ihre Rente durch Steuern schmilzt?",
+      "format": "Frage",
+      "length": 67
+    },
+    {
+      "angle_id": "A06",
+      "text": "Vorsicht: Neue Steuergesetze könnten Ihre Altersvorsorge vernichten!",
+      "format": "Schock",
+      "length": 68
+    },
+    {
+      "angle_id": "A06",
+      "text": "0 Euro Steuern: Der legale Weg zum Schutz Ihres Vermögens.",
+      "format": "Zahl",
+      "length": 58
+    },
+    {
+      "angle_id": "A07",
+      "text": "Gold glänzt nicht mehr: Suchen Sie nach einer besseren Alternative?",
+      "format": "Frage",
+      "length": 67
+    },
+    {
+      "angle_id": "A07",
+      "text": "Markt-Schock: Warum Gold Ihr Vermögen 2024 nicht mehr schützt.",
+      "format": "Schock",
+      "length": 62
+    },
+    {
+      "angle_id": "A07",
+      "text": "7x mehr Gewinn als Gold: Die neue Strategie für Krisenzeiten.",
+      "format": "Zahl",
+      "length": 61
+    },
+    {
+      "angle_id": "A08",
+      "text": "Was passiert, wenn der Staat plötzlich Ihr Vermögen besteuert?",
+      "format": "Frage",
+      "length": 62
+    },
+    {
+      "angle_id": "A08",
+      "text": "Alarm: Die neue Vermögensabgabe kommt – sind Sie vorbereitet?",
+      "format": "Schock",
+      "length": 61
+    },
+    {
+      "angle_id": "A08",
+      "text": "3 Schritte, um Ihr Kapital dem staatlichen Zugriff zu entziehen.",
+      "format": "Zahl",
+      "length": 64
+    },
+    {
+      "angle_id": "A09",
+      "text": "Warten Sie noch oder gehört die KI-Zukunft schon Ihnen?",
+      "format": "Frage",
+      "length": 55
+    },
+    {
+      "angle_id": "A09",
+      "text": "Schockierende Realität: Wer KI jetzt ignoriert, ist bald arm.",
+      "format": "Schock",
+      "length": 61
+    },
+    {
+      "angle_id": "A09",
+      "text": "1000% Gewinn: Der KI-Zug fährt ab – steigen Sie jetzt ein.",
+      "format": "Zahl",
+      "length": 58
+    },
+    {
+      "angle_id": "A10",
+      "text": "Wird der Handelskrieg Ihre Altersvorsorge zerstören?",
+      "format": "Frage",
+      "length": 52
+    },
+    {
+      "angle_id": "A10",
+      "text": "Schock-Prognose: Der EU-China-Crash kommt – ist Ihr Depot sicher?",
+      "format": "Schock",
+      "length": 65
+    },
+    {
+      "angle_id": "A10",
+      "text": "4 Wege, wie Sie Ihr Depot vor dem Handelskrieg schützen.",
+      "format": "Zahl",
+      "length": 56
+    },
+    {
+      "angle_id": "A11",
+      "text": "Dürfen Sie auf staatliche Hilfe im Alter hoffen?",
+      "format": "Frage",
+      "length": 48
+    },
+    {
+      "angle_id": "A11",
+      "text": "Insolvenz-Welle: Wenn die großen Marken fallen, was bleibt Ihnen?",
+      "format": "Schock",
+      "length": 65
+    },
+    {
+      "angle_id": "A11",
+      "text": "1.500 Euro passives Einkommen: So geht es auch ohne Job.",
+      "format": "Zahl",
+      "length": 56
+    },
+    {
+      "angle_id": "A12",
+      "text": "Wer bezahlt Ihre Rechnungen, wenn morgen die Kündigung kommt?",
+      "format": "Frage",
+      "length": 61
+    },
+    {
+      "angle_id": "A12",
+      "text": "Zalando-Schock: Der Stellenabbau ist nur der Anfang einer Krise!",
+      "format": "Schock",
+      "length": 64
+    },
+    {
+      "angle_id": "A12",
+      "text": "3 Monate Gehalt im Voraus: So bauen Sie ein Notfall-Depot auf.",
+      "format": "Zahl",
+      "length": 62
+    },
+    {
+      "angle_id": "A13",
+      "text": "Können Sie sich im Alter noch die beste Medizin leisten?",
+      "format": "Frage",
+      "length": 56
+    },
+    {
+      "angle_id": "A13",
+      "text": "Schock: Die Staatsrente reicht nicht einmal für die Pflege!",
+      "format": "Schock",
+      "length": 59
+    },
+    {
+      "angle_id": "A13",
+      "text": "100.000 Euro Reserve: Starten Sie jetzt Ihre medizinische Absicherung.",
+      "format": "Zahl",
+      "length": 70
+    },
+    {
+      "angle_id": "A14",
+      "text": "Ist Ihr Bankguthaben bei einem geopolitischen Crash noch sicher?",
+      "format": "Frage",
+      "length": 64
+    },
+    {
+      "angle_id": "A14",
+      "text": "Banken-Schock: Geopolitik bedroht Ihre Ersparnisse massiv!",
+      "format": "Schock",
+      "length": 58
+    },
+    {
+      "angle_id": "A14",
+      "text": "5 Kontinente: So diversifizieren Sie Ihr Vermögen sicher.",
+      "format": "Zahl",
+      "length": 57
+    },
+    {
+      "angle_id": "A15",
+      "text": "Was wissen die Reichen über Geld, das Ihnen verheimlicht wird?",
+      "format": "Frage",
+      "length": 62
+    },
+    {
+      "angle_id": "A15",
+      "text": "Geheimnis gelüftet: Deswegen sind Ihre Bankberater nie ehrlich zu Ihnen.",
+      "format": "Schock",
+      "length": 72
+    },
+    {
+      "angle_id": "A15",
+      "text": "1 Prozent der Bevölkerung kennt diesen Trick – erfahren Sie ihn heute.",
+      "format": "Zahl",
+      "length": 70
+    },
+    {
+      "angle_id": "A16",
+      "text": "Kann man mit nur 15 Minuten Einsatz ein Millionenvermögen bauen?",
+      "format": "Frage",
+      "length": 64
+    },
+    {
+      "angle_id": "A16",
+      "text": "Schockierend einfach: So verdienen Sie Geld, während andere arbeiten.",
+      "format": "Schock",
+      "length": 69
+    },
+    {
+      "angle_id": "A16",
+      "text": "15 Minuten täglich: Ihr Plan für das monatliche Zusatzeinkommen.",
+      "format": "Zahl",
+      "length": 64
+    },
+    {
+      "angle_id": "A17",
+      "text": "Reichen Ihnen die 6000€ vom Staat zum Überleben?",
+      "format": "Frage",
+      "length": 48
+    },
+    {
+      "angle_id": "A17",
+      "text": "Die Wahrheit ist hart: Ohne private Investition droht die Armut.",
+      "format": "Schock",
+      "length": 64
+    },
+    {
+      "angle_id": "A17",
+      "text": "Verdoppeln Sie Ihr Kapital innerhalb von 12 Monaten.",
+      "format": "Zahl",
+      "length": 52
+    },
+    {
+      "angle_id": "A18",
+      "text": "Wie Hans sein Haus vor dem Zugriff des Staates rettete.",
+      "format": "Frage",
+      "length": 55
+    },
+    {
+      "angle_id": "A18",
+      "text": "Haus-Beschlagnahmung: Diese Geschichte wird Sie wachrütteln!",
+      "format": "Schock",
+      "length": 60
+    },
+    {
+      "angle_id": "A18",
+      "text": "100% Sicher: So bleibt Ihr Haus in Familienbesitz.",
+      "format": "Zahl",
+      "length": 50
+    },
+    {
+      "angle_id": "A19",
+      "text": "Warum Ihre Bank Ihr Geld heimlich schrumpfen lässt.",
+      "format": "Frage",
+      "length": 51
+    },
+    {
+      "angle_id": "A19",
+      "text": "Skandal: Das stille Raubsystem Ihrer Sparkasse entlarvt!",
+      "format": "Schock",
+      "length": 56
+    },
+    {
+      "angle_id": "A19",
+      "text": "0 Euro Gebühren: So übernehmen Sie die Kontrolle über Ihre Finanzen.",
+      "format": "Zahl",
+      "length": 68
+    },
+    {
+      "angle_id": "A20",
+      "text": "Fühlen Sie auch, dass jeden Monat weniger auf dem Konto bleibt?",
+      "format": "Frage",
+      "length": 63
+    },
+    {
+      "angle_id": "A20",
+      "text": "Schock: Realitätscheck – Ihre Ersparnisse verlieren täglich an Wert!",
+      "format": "Schock",
+      "length": 68
+    },
+    {
+      "angle_id": "A20",
+      "text": "2000€ pro Monat: Meine Strategie für passives Einkommen.",
+      "format": "Zahl",
+      "length": 56
+    },
+    {
+      "angle_id": "A21",
+      "text": "Wussten Sie, dass Gold als Anlage ein Auslaufmodell ist?",
+      "format": "Frage",
+      "length": 56
+    },
+    {
+      "angle_id": "A21",
+      "text": "Gold-Schock: Warum Anleger jetzt massiv umschichten.",
+      "format": "Schock",
+      "length": 52
+    },
+    {
+      "angle_id": "A21",
+      "text": "15 Prozent Rendite pro Jahr – ohne das Risiko von Gold.",
+      "format": "Zahl",
+      "length": 55
+    },
+    {
+      "angle_id": "A22",
+      "text": "Verpassen Sie den KI-Boom, während andere reich werden?",
+      "format": "Frage",
+      "length": 55
+    },
+    {
+      "angle_id": "A22",
+      "text": "Dell-Explosion: Wer nicht in KI investiert, verliert den Anschluss!",
+      "format": "Schock",
+      "length": 67
+    },
+    {
+      "angle_id": "A22",
+      "text": "100 Euro Startkapital: Ihr Weg in die KI-Zukunft.",
+      "format": "Zahl",
+      "length": 49
+    },
+    {
+      "angle_id": "A23",
+      "text": "Ist Ihr Job wirklich so sicher, wie Sie glauben?",
+      "format": "Frage",
+      "length": 48
+    },
+    {
+      "angle_id": "A23",
+      "text": "Schock-Signale: Zalando-Kündigungen sind nur der Anfang.",
+      "format": "Schock",
+      "length": 56
+    },
+    {
+      "angle_id": "A23",
+      "text": "4 Schritte, um ein zweites Einkommensstandbein zu bauen.",
+      "format": "Zahl",
+      "length": 56
+    },
+    {
+      "angle_id": "A24",
+      "text": "Welcher Markt wird von Anlegern völlig unterschätzt?",
+      "format": "Frage",
+      "length": 52
+    },
+    {
+      "angle_id": "A24",
+      "text": "Geheimnis-Schock: Finanzberater verschweigen Ihnen diese Nische!",
+      "format": "Schock",
+      "length": 64
+    },
+    {
+      "angle_id": "A24",
+      "text": "99 Prozent ignorieren diesen Trend – werden Sie zum Gewinner.",
+      "format": "Zahl",
+      "length": 61
+    }
+  ],
+  "recommendations": [
+    {
+      "angle_id": "A02",
+      "rationale": "Сильный страх потери активов (дом) и привязка к реальной политической дискуссии о реформах здравоохранения делают этот триггер максимально болезненным для ЦА 35+.",
+      "freshness": "высокая",
+      "trigger_strength": "высокая",
+      "offer_fit": "высокий"
+    },
+    {
+      "angle_id": "A03",
+      "rationale": "Разоблачение инфляции как «скрытого ограбления» бьет точно в боль «потери сбережений» и идеально подходит для финансового оффера.",
+      "freshness": "высокая",
+      "trigger_strength": "высокая",
+      "offer_fit": "высокий"
+    },
+    {
+      "angle_id": "A05",
+      "rationale": "Эмоциональный триггер через страх и тревожность (сон из-за цен) с призывом к действию (пассивный доход) создает сильный контраст.",
+      "freshness": "высокая",
+      "trigger_strength": "высокая",
+      "offer_fit": "высокий"
+    },
+    {
+      "angle_id": "A08",
+      "rationale": "Тема налогов на богатство всегда вызывает сильный отклик у людей с накоплениями, предлагая решение через инвестиции.",
+      "freshness": "средняя",
+      "trigger_strength": "средняя",
+      "offer_fit": "средний"
+    },
+    {
+      "angle_id": "A19",
+      "rationale": "Использование метафоры «скрытого ограбления» усиливает страх перед инфляцией и мотивирует на смену пассивного поведения.",
+      "freshness": "высокая",
+      "trigger_strength": "средняя",
+      "offer_fit": "высокий"
+    }
+  ],
+  "risks": [
+    {
+      "inforeason_id": "IP02",
+      "legal": "низкий",
+      "platform_ban": "средний",
+      "audience_negative": "средний",
+      "reputation": "низкий",
+      "expiry": "неделя",
+      "note": "Политическая дискуссия о пенсионном обеспечении и имуществе. Риск блокировки из-за политической нетерпимости или призывов к социальному бунту. Аудитория может негативно отреагировать на призывы к конфискации имущества."
+    },
+    {
+      "inforeason_id": "IP03",
+      "legal": "низкий",
+      "platform_ban": "средний",
+      "audience_negative": "средний",
+      "reputation": "низкий",
+      "expiry": "неделя",
+      "note": "Критика инфляционной политики и государственных решений. Высокий риск попадания под политическую фильтрацию. Аудитория реагирует страхом потери сбережений, что может быть использовано для продажи финансовых продуктов."
+    },
+    {
+      "inforeason_id": "IP05",
+      "legal": "низкий",
+      "platform_ban": "низкий",
+      "audience_negative": "низкий",
+      "reputation": "низкий",
+      "expiry": "неделя",
+      "note": "Официальные данные ЕЦБ о геополитических рисках. Нейтральный повод, но может быть использован для триггера инфляционных страхов. Риск блокировки минимален, так как это новостной повод."
+    },
+    {
+      "inforeason_id": "IP08",
+      "legal": "низкий",
+      "platform_ban": "средний",
+      "audience_negative": "средний",
+      "reputation": "низкий",
+      "expiry": "неделя",
+      "note": "Новости о возможном повышении налогов для богатых. Высокий политический накал. Риск блокировки за призывы к налоговым мятежам или агитацию против политических партий. Аудитория может негативно воспринять повышение налогов."
+    }
+  ],
+  "models_used": "google/gemini-3.1-flash-lite, z-ai/glm-4.7-flash"
+}

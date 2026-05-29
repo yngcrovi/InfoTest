@@ -1,0 +1,7 @@
+# Ядро
+requests>=2.31
+feedparser>=6.0
+PyYAML>=6.0
+# Для интеграции с Google Docs (опционально, нужно только если включён google_docs):
+google-api-python-client>=2.0
+google-auth>=2.0

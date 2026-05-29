@@ -1,0 +1,117 @@
+# ============================================================
+# Конфигурация AI-мониторинга инфоповодов под GEO
+# ============================================================
+
+# Какие GEO мониторим. lang/country управляют выдачей Google News.
+geos:
+  - code: DE        # Германия
+    name: Германия
+    lang: de
+    country: DE
+    teamlead: "—"
+  - code: ES        # Испания
+    name: Испания
+    lang: es
+    country: ES
+    teamlead: "—"
+  - code: IT        # Италия
+    name: Италия
+    lang: it
+    country: IT
+    teamlead: "—"
+  - code: FR        # Франция
+    name: Франция
+    lang: fr
+    country: FR
+    teamlead: "—"
+  - code: PL        # Польша
+    name: Польша
+    lang: pl
+    country: PL
+    teamlead: "—"
+  - code: NL        # Нидерланды
+    name: Нидерланды
+    lang: nl
+    country: NL
+    teamlead: "—"
+  - code: PT        # Португалия
+    name: Португалия
+    lang: pt
+    country: PT
+    teamlead: "—"
+
+# Тематические запросы (помимо топ-новостей страны).
+# Подставляются в Google News search для каждого GEO.
+# Можно писать на языке GEO — так релевантнее. Здесь — нейтрально.
+topics:
+  - economy        # экономика, инфляция
+  - banks taxes    # банки / налоги
+  - salary prices  # зарплаты / цены
+  - scandal        # скандалы
+  - celebrity      # селебы
+  - crisis         # кризис
+
+# Сколько сырых статей максимум тянуть на один GEO до классификации.
+max_articles_per_geo: 60
+
+# Дополнительные источники (помимо Google News RSS).
+sources:
+  x:
+    enabled: true        # требует X_BEARER_TOKEN в .env (платный X API Basic+)
+    max_results: 25      # твитов на GEO
+    min_likes: 5         # порог вовлечённости (отсев невирусного)
+    # ВАЖНО: для релевантных твитов темы (topics ниже) лучше задавать
+    # на языке GEO — X ищет по тексту с фильтром lang:<язык GEO>.
+# Период покрытия новостей (дней) — для шапки и фильтра по дате.
+coverage_days: 7
+
+# Целевые объёмы по блокам ТЗ.
+targets:
+  inforeasons: 16     # Блок 1: 10-20
+  angles: 24          # Блок 2: 20-30
+  headlines_per_idea: 3   # Блок 3: 3-5 на идею
+  top_ideas: 5        # Блок 4: топ-5
+
+# Описание оффера/вертикали — даётся модели, чтобы привязывать углы.
+# Замени под свой реальный продукт.
+offer: >
+  Финансовый оффер: онлайн-платформа для заработка/инвестиций,
+  целевая аудитория 35+, боли — маленькие пенсии, рост цен,
+  страх потерять сбережения, желание быстрого пассивного дохода.
+
+# ---------- Модели по этапам пайплайна ----------
+# primary пробуется первым, при ошибке/таймауте идём по fallbacks.
+# Gemini-3.1-flash-lite — primary везде: в тестах стабильно быстрый (3-15с).
+# GLM-4.7-flash — первый fallback: дешевле, но через OpenRouter нестабилен по
+#   латентности (иногда 3с, иногда виснет), поэтому не на критическом пути.
+# deepseek-v4-flash — аварийный резерв.
+models:
+  classify:
+    primary: google/gemini-3.1-flash-lite
+    fallbacks: [z-ai/glm-4.7-flash, deepseek/deepseek-v4-flash]
+  angles:
+    primary: google/gemini-3.1-flash-lite
+    fallbacks: [z-ai/glm-4.7-flash, deepseek/deepseek-v4-flash]
+  headlines:
+    primary: google/gemini-3.1-flash-lite
+    fallbacks: [z-ai/glm-4.7-flash, deepseek/deepseek-v4-flash]
+  risks:
+    primary: google/gemini-3.1-flash-lite
+    fallbacks: [z-ai/glm-4.7-flash, deepseek/deepseek-v4-flash]
+  recommend:
+    primary: google/gemini-3.1-flash-lite
+    fallbacks: [z-ai/glm-4.7-flash, deepseek/deepseek-v4-flash]
+
+# Язык, на котором AI пишет отчёт (углы/заголовки модель может давать на языке GEO).
+output_lang: ru
+
+# ---------- Доставка готового выпуска ----------
+delivery:
+  telegram:
+    enabled: true
+    # токен и chat_id берутся из .env: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
+  google_docs:
+    enabled: false          # включи, когда положишь ключ сервисного аккаунта
+    # путь к JSON-ключу и (опц.) папка Drive — из .env:
+    #   GOOGLE_SA_PATH, GOOGLE_DRIVE_FOLDER_ID
+
